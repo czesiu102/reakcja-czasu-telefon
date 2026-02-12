@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Czas reakcji</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+    <h1>Czas reakcji</h1>
+</header>
+<main>
+    <section>
+        <h2>Witaj w grze!</h2>
+        <p>Instrukcja:</p>
+        <ul>
+            <li>Kliknij <b>START</b></li>
+            <li>Czekaj aż blok zmieni kolor na <span id="zielonytekst"><b>zielony</b></span></li>
+            <li>Kliknij w blok jak najszybciej od momentu <b>zmiany koloru</b></li>
+            <li>Przycisk <b>R</b> resetuje grę</li>
+        </ul>
+        <input type="button" value="START" id="start" onclick="gra_start()" class="starthover">
+        <input type="button" id="blokgry" class="czerwony" onclick="gra()" value="Rozpocznij grę przyciskiem START" disabled>
+    <h3 id="wynik">Twój czas ... ms</h3>
+    </section>
+    <script src="script.js"></script>
+</main>
+</body>
+</html>
